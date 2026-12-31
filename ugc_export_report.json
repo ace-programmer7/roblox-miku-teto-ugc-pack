@@ -1,0 +1,76 @@
+{
+  "separate_accessories": [
+    {
+      "file": "UGC_Teto_TwinDrills_Hair.fbx",
+      "triangles": 4000,
+      "under_4k_limit": true
+    },
+    {
+      "file": "UGC_Teto_ItaBackpack.fbx",
+      "triangles": 1140,
+      "under_4k_limit": true
+    },
+    {
+      "file": "UGC_Teto_FrenchBaguette.fbx",
+      "triangles": 1028,
+      "under_4k_limit": true
+    },
+    {
+      "file": "UGC_Miku_TwinTails_Hair.fbx",
+      "triangles": 3324,
+      "under_4k_limit": true
+    },
+    {
+      "file": "UGC_Miku_ItaBackpack.fbx",
+      "triangles": 1140,
+      "under_4k_limit": true
+    },
+    {
+      "file": "UGC_Miku_GreenOnion_Leek.fbx",
+      "triangles": 1140,
+      "under_4k_limit": true
+    },
+    {
+      "file": "UGC_SakuraMiku_TwinTails_Hair.fbx",
+      "triangles": 3296,
+      "under_4k_limit": true
+    },
+    {
+      "file": "UGC_SakuraMiku_PlushBag.fbx",
+      "triangles": 1140,
+      "under_4k_limit": true
+    },
+    {
+      "file": "UGC_SnowMiku_TwinTails_Hair.fbx",
+      "triangles": 2888,
+      "under_4k_limit": true
+    },
+    {
+      "file": "UGC_SnowMiku_ScarfAndBow.fbx",
+      "triangles": 1104,
+      "under_4k_limit": true
+    }
+  ],
+  "full_bundles": [
+    {
+      "character": "KasaneTeto",
+      "body_only_fbx": "Bundle_KasaneTeto_BodyOnly_R15.fbx",
+      "complete_pack_fbx": "Bundle_KasaneTeto_CompletePack.fbx"
+    },
+    {
+      "character": "HatsuneMiku",
+      "body_only_fbx": "Bundle_HatsuneMiku_BodyOnly_R15.fbx",
+      "complete_pack_fbx": "Bundle_HatsuneMiku_CompletePack.fbx"
+    },
+    {
+      "character": "SakuraMiku",
+      "body_only_fbx": "Bundle_SakuraMiku_BodyOnly_R15.fbx",
+      "complete_pack_fbx": "Bundle_SakuraMiku_CompletePack.fbx"
+    },
+    {
+      "character": "SnowMiku",
+      "body_only_fbx": "Bundle_SnowMiku_BodyOnly_R15.fbx",
+      "complete_pack_fbx": "Bundle_SnowMiku_CompletePack.fbx"
+    }
+  ]
+}
